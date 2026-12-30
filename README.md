@@ -1,4 +1,5 @@
-My name is Zhang ZE
+My name is Zhang ZE.
+
 I am a student at SYSU.
 
 ## Research Interests
